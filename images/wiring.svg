@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="Two ultrasonic sensors send distance to a Raspberry Pi 4, which sends PWM to a Cytron motor driver. A 3S LiPo battery feeds a power harness, which powers the motor driver and, through a buck converter, the Raspberry Pi. The driver powers the drive motors."><style>.bx{fill:#fff;stroke:#000;stroke-width:1.5}.t{fill:#000;font:700 18px "Times New Roman",Times,serif;text-anchor:middle}.s{fill:#000;font:400 16px "Times New Roman",Times,serif;text-anchor:middle}.pw{stroke:#b3261e;stroke-width:3;fill:none}.sg{stroke:#b06a00;stroke-width:3;fill:none}.hp{fill:#b3261e}.hs{fill:#b06a00}</style><rect width="920" height="280" fill="#fff"/>
+      <defs><marker id="wp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path class="hp" d="M0 0L10 5L0 10z"/></marker><marker id="ws" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path class="hs" d="M0 0L10 5L0 10z"/></marker></defs>
+      <rect class="bx" x="240" y="16" width="200" height="84" rx="4"/><text class="t" x="340" y="51.5">Buck converter</text><text class="s" x="340" y="75.5">USB-C output</text>
+      <rect class="bx" x="500" y="16" width="200" height="84" rx="4"/><text class="t" x="600" y="51.5">Raspberry Pi 4</text><text class="s" x="600" y="75.5">Python control loop</text>
+      <rect class="bx" x="770" y="16" width="140" height="84" rx="4"/><text class="t" x="840" y="39.5">2 ultrasonic</text><text class="t" x="840" y="63.5">sensors</text><text class="s" x="840" y="87.5">HC-SR04P</text>
+      <rect class="bx" x="10" y="180" width="180" height="84" rx="4"/><text class="t" x="100" y="215.5">3S LiPo battery</text><text class="s" x="100" y="239.5">2200 mAh</text>
+      <rect class="bx" x="240" y="180" width="200" height="84" rx="4"/><text class="t" x="340" y="215.5">Power harness</text><text class="s" x="340" y="239.5">WAGO connectors</text>
+      <rect class="bx" x="500" y="180" width="200" height="84" rx="4"/><text class="t" x="600" y="215.5">Motor driver</text><text class="s" x="600" y="239.5">Cytron MDD10A</text>
+      <rect class="bx" x="770" y="180" width="140" height="84" rx="4"/><text class="t" x="840" y="227.5">Drive motors</text>
+      <path class="pw" d="M190 222H236" marker-end="url(#wp)"/>
+      <path class="pw" d="M440 222H496" marker-end="url(#wp)"/>
+      <path class="pw" d="M700 222H766" marker-end="url(#wp)"/>
+      <path class="pw" d="M340 180V104" marker-end="url(#wp)"/>
+      <path class="pw" d="M440 58H496" marker-end="url(#wp)"/>
+      <path class="sg" d="M770 58H704" marker-end="url(#ws)"/><text class="s" x="735" y="46">distance</text>
+      <path class="sg" d="M600 100V176" marker-end="url(#ws)"/><text class="s" x="628" y="144">PWM</text>
+    </svg>
