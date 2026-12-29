@@ -6,7 +6,7 @@ A four-wheeled rover that drives around on its own and steers away from walls an
 
 ## Why it has two sensors
 
-The first version had one ultrasonic sensor. It couldn't see to its sides, so it kept running them into walls. I added a second sensor and designed a mount in SolidWorks that sets the two 60 degrees apart. After that, it cleared the walls.
+The first version had one ultrasonic sensor. It couldn't see to its sides, so it kept running them into walls. I added a second sensor and designed a mount in SolidWorks that points the two 60 degrees apart, each angled 30 degrees off center. After that, it cleared the walls.
 
 ## How it decides
 
